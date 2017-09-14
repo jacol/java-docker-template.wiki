@@ -1,7 +1,10 @@
 Welcome to the java-docker-template wiki!
 
 Run instructions:
+
+#+BEGIN_EXAMPLE
 mvn clean
 mvn install
 docker build -f Dockerfile -t java-hello-world .
 docker run java-hello-world
+ #+END_EXAMPLE
